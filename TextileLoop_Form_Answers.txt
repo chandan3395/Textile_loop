@@ -1,0 +1,33 @@
+TextileLoop | Google Form answer sheet
+
+A. Select an Environmental Problem
+Textile Waste Disposal
+
+B. Why Does This Problem Matter?
+Textile disposal wastes the materials and resources used to make products. A backpack often combines fabric, padding, zippers and plastic fittings, so it cannot automatically be treated as recyclable textile. Repair, reuse and responsible sorting can reduce premature disposal and help direct items to services that actually accept them.
+
+C. Proposed Digital Solution
+TextileLoop is a browser-based condition assessment and action-log platform. Users enter the type, material label, condition and damaged part of a bag or other textile item. Rule-based recommendations prioritise repair, then reuse or donation when the item is usable, then accepted material recovery if no further use is suitable. A manually verified directory filters repair shops, donation services and recyclers by item/material acceptance. Users confirm what actually happened and view progress.
+
+D. Technology Used (select only these)
+Web Application; Data Analytics. Web Application provides the browser interface and local records. Data Analytics calculates descriptive summaries from the recorded events. No AI, ML, IoT, sensors, GIS, cloud or other technology is required for this proposed version.
+
+E. Input Data Required
+Item ID, type, material label (including unknown/mixed), condition, damaged component, cleanliness/usability status, action date, provider and accepted categories, outcome, measured item or removed-part mass (optional), and repair follow-up status. Sources: owner inspection, care labels, campus reuse drives, repair/donation/recycling providers and measured item mass.
+
+F. How Does the System Work?
+Input: Item ID, type, material label (including unknown/mixed), condition, damaged component, cleanliness/usability status, action date, provider and accepted categories, outcome, measured item or removed-part mass (optional), and repair follow-up status.
+Processing: Validate item ID and condition. If repairable, suggest professional repair; if clean and usable, suggest reuse or donation based on user intent; if unsuitable for further use, show only providers confirming acceptance of its material and item type. Unknown or mixed materials require provider assessment. Do not recommend donation of unsuitable items. Record completed action separately from recommendations and count unique items by current outcome.
+Output: Recommended pathway, matching provider list, confirmed repairs/reuses/donations/recovery handovers, and measured mass by outcome when available.
+
+G. Expected Environmental Benefits
+- Prevent premature disposal by tracking unique textile items successfully repaired.
+- Extend useful life through reuse; track items kept in use at follow-up.
+- Support redistribution of usable items; count accepted donations rather than intended donations.
+- Improve sorting and recovery of unsuitable items; count confirmed handovers accepted by relevant providers.
+- Encourage replaceable parts and material awareness; record repaired components and measured mass routed by outcome.
+
+H. Developed System / Prototype / Architecture Link
+Upload the completed TextileLoop architecture and workflow PNGs (or the revised DOCX) to a shareable Google Drive location. Paste the actual viewable URL here after checking permissions. Alternatively use the real GitHub/demo URL after implementation. A local HTML prototype is included as index.html. No public URL exists yet; upload the architecture or publish the prototype and paste the real accessible link. Do not paste this instruction as the link.
+
+Project status: architecture/flowchart completed; local proof of concept implemented; JavaScript syntax and rule checks passed. Browser functional validation and public hosting remain pending. The full design includes future features beyond the proof of concept.
